@@ -1,0 +1,183 @@
+1) Read Aloud:
+
+just read back the sentence given in the screen
+
+-------------------------------------------------------------
+
+2) Repeat Sentence:
+
+hear the sentence from the audio and say again
+
+-------------------------------------------------------------
+
+3) Describe Image:
+
+speak about image for 40 seconds, but 40 seconds fully not necessary. 25 to 30 seconds kinda enough 
+
+Template:
+
+Introduction:
+The image provided is a ________ that gives information about ________
+While x axis talks about __________, y axis talks about ________ (only for bar graph, line graph and area chart)
+
+Main Details:
+It is evident that ______
+Conversely, _________
+Another interesting point is _________
+
+Concluding Summary:
+"Overall, this image illustrates _________"
+
+-------------------------------------------------------------
+
+4) Retell Lecture:
+
+1 min audio, take short notes, speak for 40 seconds, 25 to 30 seconds enough
+
+New template:
+
+The lecture discusses __________
+In the beginning, the speaker explained about__________
+Later, the speaker said __________
+Here, the speaker also mentioned __________
+In conclusion, the lecture effectively summarized __________
+
+-------------------------------------------------------------
+
+5) Answer Short Question:
+
+random question or tell i do not know the answer
+
+-------------------------------------------------------------
+
+6) Summarize Group Discussion:
+
+same as retell concept except tehre will be 3 speakers.
+
+take notes like around 10-14 sentences overall from all speakers and just say as the template
+speaker 1 said
+he also mentioned
+speaker 2 stareted by saying
+later he said
+speaker 3 said
+soeaker 3 also told that he
+
+-------------------------------------------------------------
+
+7) Respond to a Situation:
+
+HI (TAKE THE NAME FROM QUESTION- PROFESSOR, TEACHER, POLICE ETC)
+Firstly, it is quite evident that______
+Then, it seems that______
+Therefore, I would request you to _____
+
+ -------------------------------------------------------------
+
+8) Summarize Written Text:
+
+sentence1, and sentence2, but sentence 3.
+just copy paste from start, middle and end. just copy paste!!
+
+-------------------------------------------------------------
+
+9) Write Essay:
+4 para structure:-
+Introduction
+Body 1
+Body 2
+Conclusion
+
+For each body: Body 1 and body 2
+Main idea
+Supporting idea
+Example
+conclusion
+
+-------------------------------------------------------------
+
+10) Fill in the Blanks (Dropdown):
+
+slect corect option inbetween sentence from dropdown
+
+-------------------------------------------------------------
+
+11) MC Multiple Answers:
+
+suggest to click on one option and move one for 2 questions.
+
+-------------------------------------------------------------
+
+12) Re-order Paragraphs: dont spend more than 1 minute for this type of question
+
+drag and drop in correct order
+
+-------------------------------------------------------------
+
+13) Fill in the Blanks (Drag & Drop):
+
+drag and drop the correct anshwer inbetween the sentence
+
+-------------------------------------------------------------
+
+14) MC Single Answer: not important.
+ 
+quickly complete and move on
+
+-------------------------------------------------------------
+
+15) Summarize Spoken Text: 1 question - very important
+
+take notes and transform into sentences
+
+The lecture is about [main topic].
+Firstly, the speaker [described/explained/highlighted] [point 1].
+Then, he/she [discussed/elaborated on] [point 2].
+After that, ____[point 3]
+In conclusion(or In addition), ______[point 4]
+
+-------------------------------------------------------------
+
+16) MC Multiple Answers: not so important
+after audio end select one and move on
+
+-------------------------------------------------------------
+
+17) Fill in the Blanks:
+
+hear audio and fill in the balnks inbetween sentence
+
+-------------------------------------------------------------
+
+18) Highlight Correct Summary:
+
+hear audio and select one and move on
+
+-------------------------------------------------------------
+
+19) MC Single Answer:
+
+after audio end select one and move on
+
+-------------------------------------------------------------
+
+20) Select Missing Word:
+
+after audio end select one and move on
+
+-------------------------------------------------------------
+
+21) Highlight Incorrect Word: negative marking
+
+hear the audio and markthe work in the sentence whic are intentionally mispronounced
+
+-------------------------------------------------------------
+
+22) Write from Dictation: most important
+
+hear the audio and type all the words from the audio, do not need to be grammatical or anything
+
+first just write short forms of all words and then expand it below.
+
+add extra words if you heared just in random order at the end, it will work fine.
+
+-------------------------------------------------------------
