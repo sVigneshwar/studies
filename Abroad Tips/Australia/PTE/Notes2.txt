@@ -1,0 +1,45 @@
+DESCRIBE IMAGE:
+The image provides information about
+it clearly shows
+Looking at the details
+In addition
+Furthermore
+Overall, the image highlights
+
+-------------------------------------------------------------------------------------------
+SUMMARIZE GROUP DISCUSSION:
+“The discussion focuses on [MAIN TOPIC]. The first speaker discusses [SPEAKER 1 MAIN POINT], particularly mentioning [DETAIL]. The second speaker focuses on [SPEAKER 2 MAIN POINT] and suggests that [DETAIL]. In contrast/agreement, the third speaker discusses [SPEAKER 3 MAIN POINT], emphasizing [DETAIL]. Overall, the participants present different perspectives on [TOPIC], with the main points being [POINT 1], [POINT 2], and [POINT 3].”
+
+-------------------------------------------------------------------------------------------
+RESPOND TO A SITUATION
+“Excuse me, [PERSON]. I’m contacting you regarding [SITUATION]. I understand that [CONTEXT/PROBLEM]. I would like to [REQUEST/ACTION] because [REASON]. If possible, could you please [SPECIFIC REQUEST]? I would really appreciate your help with this. Thank you for your understanding.”
+
+-------------------------------------------------------------------------------------------
+ESSAY — Your W85 target
+Introduction
+
+“The issue of whether [PARAPHRASE TOPIC] has become a widely discussed topic. While some people believe that [VIEW 1], others argue that [VIEW 2]. In my opinion, [YOUR POSITION], mainly because [REASON 1] and [REASON 2].”
+
+Body 1
+
+“The first reason for my view is that [REASON 1]. This is because [EXPLANATION]. For example, [SPECIFIC EXAMPLE]. As a result, [CONSEQUENCE]. Therefore, [LINK BACK TO POSITION].”
+
+Body 2
+
+“Another important factor is that [REASON 2]. In other words, [EXPLANATION]. For instance, [SPECIFIC EXAMPLE]. This can lead to [CONSEQUENCE]. Therefore, [LINK BACK TO ARGUMENT].”
+
+Conclusion
+
+“In conclusion, although [OPPOSING VIEW] may have some advantages, I believe that [YOUR POSITION] is more beneficial because of [REASON 1] and [REASON 2]. Therefore, [FINAL THOUGHT].”
+
+-------------------------------------------------------------------------------------------
+SUMMARIZE WRITTEN TEXT
+
+⭐ SWT template
+
+“The passage discusses [MAIN TOPIC], explaining that [MAIN POINT 1], while also highlighting [MAIN POINT 2], and further emphasizing that [MAIN POINT 3], which demonstrates that [OVERALL CONCLUSION].”
+
+-------------------------------------------------------------------------------------------
+SUMMARIZE SPOKEN TEXT
+
+“The lecture discusses [MAIN TOPIC]. The speaker explains that [MAIN POINT 1]. Furthermore, [MAIN POINT 2], while [MAIN POINT 3]. The speaker also highlights [SUPPORTING DETAIL]. Overall, the lecture emphasizes that [MAIN CONCLUSION/IMPLICATION].”

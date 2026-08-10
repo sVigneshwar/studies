@@ -156,7 +156,7 @@ hear audio and select one and move on
 
 19) MC Single Answer:
 
-after audio end select one and move on
+after audio end select one and move on[ ]
 
 -------------------------------------------------------------
 

@@ -1,0 +1,46 @@
+New Score Weightage Chart
+
+Module      Question                               Avg Qs  Listening  Speaking  Reading  Writing  Total
+---------------------------------------------------------------------------------------------------------
+Speaking    Read Aloud                             6-7         -         8.00       -        -      8.00
+Speaking    Repeat Sentence                       10-12      15.00      14.00       -        -     29.00
+Speaking    Describe Image                         5-6         -        28.00       -        -     28.00
+Speaking    Re-Tell Lecture                        2-3       12.00      11.00       -        -     23.00
+Speaking    Answer Short Question                  5-6        3.00         -         -        -      3.00
+Speaking    Summarize Group Discussion             2-3       18.00      17.00       -        -     35.00
+Speaking    Respond to a Situation                 2-3         -        12.00       -        -     12.00
+
+Writing     Summarize Written Text                  2          -          -       20.00    25.00   45.00
+Writing     Essay                                  1          -          -         -      28.00   28.00
+
+Reading     Fill in the Blanks (Drop-Down)         5-6         -          -       25.00      -     25.00
+Reading     MCQ - Multiple                         2-3         -          -        4.00      -      4.00
+Reading     Re-order Paragraph                     2-3         -          -        8.00      -      8.00
+Reading     Fill in the Blanks (Drag & Drop)       4-5         -          -       17.00      -     17.00
+Reading     MCQ - Single                           2-3         -          -        2.00      -      2.00
+
+Listening   Summarize Spoken Text                  1         9.00         -         -      17.00   26.00
+Listening   MCQ - Multiple                         2-3       3.00         -         -        -      3.00
+Listening   Fill in the Blanks                     2-3       7.00         -         -        -      7.00
+Listening   MCQ - Single                           2-3       1.50         -         -        -      1.50
+Listening   Select Missing Word                    1-2       1.00         -         -        -      1.00
+Listening   Highlight Correct Summary              2-3       1.50         -        2.00      -      3.50
+Listening   Highlight Incorrect Words              2-3       7.00       12.00       -        -     19.00
+Listening   Write from Dictation                   3-4      12.00         -         -      20.00   32.00
+
+---------------------------------------------------------------------------------------------------------
+Totals                                                       90.00      90.00     90.00    90.00  360.00
+
+
+
+Priorities:
+
+Summarize Written Text	45
+Summarize Group Discussion	35
+Write from Dictation	32
+Repeat Sentence	29
+Describe Image	28
+Essay	28
+Summarize Spoken Text	26
+Fill in the Blanks (Reading - Drop Down)	25
+Re-Tell Lecture	23
