@@ -1,3 +1,19 @@
+Speaking:
+Describe image - 28
+Summarise Group Discussion - 17
+Respond to a situation - 12
+Repeat sentence - 14
+Re-tell Lecture - 11
+Read aloud - 8
+
+Writing:
+Essay - 28
+Summarize written text - 25
+Write from dictation - 20
+Summarize Spoken Text - 17
+
+-------------------------------------------------------------------------------------------
+
 DESCRIBE IMAGE:
 The image provides information about
 it clearly shows
@@ -16,21 +32,22 @@ RESPOND TO A SITUATION
 
 -------------------------------------------------------------------------------------------
 ESSAY — Your W85 target
-Introduction
 
-“The issue of whether [PARAPHRASE TOPIC] has become a widely discussed topic. While some people believe that [VIEW 1], others argue that [VIEW 2]. In my opinion, [YOUR POSITION], mainly because [REASON 1] and [REASON 2].”
+can be used for:
+- advantages/disadvantages
+- cause and effect
+- problem and solutions
+
+Introduction
 
 Body 1
 
-“The first reason for my view is that [REASON 1]. This is because [EXPLANATION]. For example, [SPECIFIC EXAMPLE]. As a result, [CONSEQUENCE]. Therefore, [LINK BACK TO POSITION].”
 
 Body 2
 
-“Another important factor is that [REASON 2]. In other words, [EXPLANATION]. For instance, [SPECIFIC EXAMPLE]. This can lead to [CONSEQUENCE]. Therefore, [LINK BACK TO ARGUMENT].”
 
 Conclusion
 
-“In conclusion, although [OPPOSING VIEW] may have some advantages, I believe that [YOUR POSITION] is more beneficial because of [REASON 1] and [REASON 2]. Therefore, [FINAL THOUGHT].”
 
 -------------------------------------------------------------------------------------------
 SUMMARIZE WRITTEN TEXT
@@ -39,7 +56,12 @@ SUMMARIZE WRITTEN TEXT
 
 “The passage discusses [MAIN TOPIC], explaining that [MAIN POINT 1], while also highlighting [MAIN POINT 2], and further emphasizing that [MAIN POINT 3], which demonstrates that [OVERALL CONCLUSION].”
 
--------------------------------------------------------------------------------------------
-SUMMARIZE SPOKEN TEXT
 
-“The lecture discusses [MAIN TOPIC]. The speaker explains that [MAIN POINT 1]. Furthermore, [MAIN POINT 2], while [MAIN POINT 3]. The speaker also highlights [SUPPORTING DETAIL]. Overall, the lecture emphasizes that [MAIN CONCLUSION/IMPLICATION].”
+[S1], and [S2], furthermore, [S3], moreover, [S4].
+
+Change 3-4 words overall so that it does not look copied.
+
+-------------------------------------------------------------------------------------------
+SUMMARIZE SPOKEN TEXT - [same as summarize writtern text]
+
+The lecture was about. Firsty [S1]. Furthermore, [S2]. Moreover, [S4]. To conclude, [S5].
